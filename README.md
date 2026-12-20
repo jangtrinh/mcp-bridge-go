@@ -1,5 +1,7 @@
 # mcp-bridge-go
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jangtrinh-mcp-bridge-go-0cb9e9d0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jangtrinh-mcp-bridge-go-0cb9e9d0)
+
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/readme/cover-dark.png">
